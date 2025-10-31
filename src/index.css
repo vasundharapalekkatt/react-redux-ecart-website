@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+*{
+  font-family: "Libertinus Serif", serif;
+  background-color: white;
+  color: black;
+  }
